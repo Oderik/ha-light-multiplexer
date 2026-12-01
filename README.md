@@ -2,6 +2,8 @@
 
 A Home Assistant helper that presents one physical RGB-capable light as a white main light and one or more RGB signal lights. Each virtual light keeps its own desired state; the helper selects what the physical source displays.
 
+Light Multiplexer was developed through vibe coding.
+
 This is experimental software targeting **Home Assistant Core 2026.11.0 or later**. Backend tests target 2026.11.0; other versions and physical hardware have not been verified. The configuration UI is available in English and German.
 
 ## Installation
